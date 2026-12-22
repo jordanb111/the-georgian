@@ -1,0 +1,7 @@
+# robots.txt for https://www.thegeorgianapts.com/
+# Upload to the root of the GitHub Pages repo jordanb111/the-georgian (next to index.html and CNAME).
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.thegeorgianapts.com/sitemap.xml

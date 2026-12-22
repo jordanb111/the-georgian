@@ -105,6 +105,11 @@
         });
       })
       .then(function () {
+        if (window.gtag) {
+          gtag('event', 'generate_lead', { form: 'tour_request' });
+          // Google Ads: Georgian - Tour Request (generate_lead)
+          gtag('event', 'conversion', { 'send_to': 'AW-18612432305/7aigCMzswNIdELHbjKtF', 'value': 1.0, 'currency': 'USD' });
+        }
         form.hidden = true;
         successPanel.hidden = false;
         successPanel.focus();

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.thegeorgianapts.com/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/hero-pool-2400.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/hero-aerial-2400.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/hero-square-2400.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/community-courtyard.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/interior-living.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/interior-kitchen.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/interior-bedroom.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/amenity-walkway-pool.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.thegeorgianapts.com/assets/amenity-aerial-pool.jpg</image:loc></image:image>
+  </url>
+</urlset>

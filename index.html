@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <!-- Google tag (gtag.js): GA4 G-ZHTTKHK016 + Google Ads AW-18612432305 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHTTKHK016"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-ZHTTKHK016');
+    gtag('config', 'AW-18612432305');
+    // Google Ads: Calls from website (swaps the displayed (512) 930-0933 for a Google forwarding number for ad visitors)
+    gtag('config', 'AW-18612432305/c34TCMjdy9IdELHbjKtF', {
+      'phone_conversion_number': '(512) 930-0933'
+    });
+  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light">
@@ -18,40 +31,78 @@
   <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="assets/hero-pool-2400.jpg" imagesrcset="assets/hero-pool-1200.jpg 1200w, assets/hero-pool-2400.jpg 2400w" imagesizes="100vw">
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="preload" as="image" href="assets/hero-pool-2400.webp" imagesrcset="assets/hero-pool-1200.webp 1200w, assets/hero-pool-2400.webp 2400w" imagesizes="100vw" type="image/webp">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+  <link rel="stylesheet" href="styles.css?v=6">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ApartmentComplex",
-    "name": "The Georgian",
-    "description": "A 40-unit, two-story garden-style apartment community set around a central courtyard and swimming pool, 0.6 miles south of Historic Georgetown Square.",
+    "@id": "https://www.thegeorgianapts.com/#apartmentcomplex",
+    "name": "The Georgian Apartments",
+    "alternateName": "The Georgian",
+    "description": "The Georgian Apartments is a 41-unit, two-story garden-style community with 40 one-bedroom apartments of about 620 sq ft set around a central courtyard and swimming pool, 0.6 miles south of Historic Georgetown Square in Georgetown, Texas. One-bedroom rents range from $1,000 to $1,200 per month. Managed by Cottage Rose Property Management.",
     "url": "https://www.thegeorgianapts.com/",
-    "image": "https://www.thegeorgianapts.com/assets/og-pool.jpg",
+    "logo": "https://www.thegeorgianapts.com/favicon.svg",
+    "image": [
+      "https://www.thegeorgianapts.com/assets/og-pool.jpg",
+      "https://www.thegeorgianapts.com/assets/hero-pool-2400.jpg",
+      "https://www.thegeorgianapts.com/assets/community-courtyard.jpg"
+    ],
+    "telephone": "+1-512-930-0933",
+    "email": "manager@cottagerosepm.com",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "1700 S Austin Ave",
+      "streetAddress": "1700 South Austin Ave",
       "addressLocality": "Georgetown",
       "addressRegion": "TX",
       "postalCode": "78626",
       "addressCountry": "US"
     },
-    "numberOfAccommodationUnits": 40,
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 30.629066,
+      "longitude": -97.678020
+    },
+    "hasMap": "https://www.google.com/maps/search/?api=1&query=The+Georgian+Apartments+1700+S+Austin+Ave+Georgetown+TX+78626",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Sunday"],
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    ],
+    "priceRange": "$1,000-$1,200",
+    "petsAllowed": true,
+    "numberOfAccommodationUnits": {
+      "@type": "QuantitativeValue",
+      "value": 41
+    },
     "tourBookingPage": "https://www.thegeorgianapts.com/#contact",
     "amenityFeature": [
       { "@type": "LocationFeatureSpecification", "name": "Swimming pool", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "Central courtyard", "value": true },
       { "@type": "LocationFeatureSpecification", "name": "On-site laundry", "value": true },
-      { "@type": "LocationFeatureSpecification", "name": "Off-street parking", "value": true }
+      { "@type": "LocationFeatureSpecification", "name": "Off-street parking", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Private patio or balcony", "value": true },
+      { "@type": "LocationFeatureSpecification", "name": "Pet friendly (cats and small dogs)", "value": true }
     ],
     "containsPlace": {
       "@type": "Apartment",
       "name": "One-Bedroom Residence",
       "numberOfBedrooms": 1,
       "numberOfBathroomsTotal": 1,
-      "floorSize": { "@type": "QuantitativeValue", "value": 620, "unitCode": "FTK" }
-    }
+      "floorSize": { "@type": "QuantitativeValue", "value": 620, "unitCode": "FTK" },
+      "petsAllowed": true
+    },
+    "sameAs": [
+      "https://www.google.com/maps/search/?api=1&query=The+Georgian+Apartments+1700+S+Austin+Ave+Georgetown+TX+78626",
+      "https://www.zillow.com/apartments/georgetown-tx/georgian-apartments/5ZbTbb/",
+      "https://hotpads.com/georgian-apartments-georgetown-tx-78626-svkzc9/pad",
+      "https://www.realtor.com/rentals/details/1700-S-Austin-Ave_Georgetown_TX_78626_M95237-44051"
+    ]
   }
   </script>
 </head>
@@ -119,8 +170,10 @@
           <li><a href="#neighborhood">Neighborhood</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
+        <a href="tel:+15129300933" class="header-phone" aria-label="Call The Georgian leasing office at (512) 930-0933">(512) 930-0933</a>
         <a href="#contact" class="btn btn-primary">Schedule a Tour</a>
       </nav>
+      <a href="tel:+15129300933" class="header-phone header-phone-mobile" aria-label="Call The Georgian leasing office at (512) 930-0933">(512) 930-0933</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg></button>
     </div>
   </header>
@@ -129,15 +182,15 @@
 
     <section class="hero" id="top">
       <div class="hero-slides" role="group" aria-roledescription="carousel" aria-label="Photos of The Georgian and downtown Georgetown">
-        <img class="hero-slide is-active" src="assets/hero-pool-2400.jpg" srcset="assets/hero-pool-1200.jpg 1200w, assets/hero-pool-2400.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="" fetchpriority="high">
-        <img class="hero-slide" src="assets/hero-aerial-2400.jpg" srcset="assets/hero-aerial-1200.jpg 1200w, assets/hero-aerial-2400.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="" decoding="async">
-        <img class="hero-slide" src="assets/hero-square-2400.jpg" srcset="assets/hero-square-1200.jpg 1200w, assets/hero-square-2400.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="" decoding="async">
+        <img class="hero-slide is-active" src="assets/hero-pool-2400.webp" srcset="assets/hero-pool-1200.webp 1200w, assets/hero-pool-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Courtyard swimming pool shaded by live oaks at The Georgian Apartments in Georgetown, TX" fetchpriority="high">
+        <img class="hero-slide" src="assets/hero-aerial-2400.webp" srcset="assets/hero-aerial-1200.webp 1200w, assets/hero-aerial-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Aerial view of The Georgian Apartments, a two-story courtyard community at 1700 S Austin Ave, Georgetown, TX" decoding="async">
+        <img class="hero-slide" src="assets/hero-square-2400.webp" srcset="assets/hero-square-1200.webp 1200w, assets/hero-square-2400.webp 2400w" sizes="100vw" width="2400" height="1600" alt="Historic Georgetown Square, a 10-minute walk from The Georgian Apartments" decoding="async">
       </div>
       <div class="container">
         <div class="hero-copy">
           <svg class="hero-mark" width="72" height="92" aria-hidden="true" focusable="false"><use href="#mark"/></svg>
           <p class="eyebrow">1700 S Austin Ave &middot; Georgetown, Texas</p>
-          <h1 class="hero-headline">Find Your Place in&nbsp;Georgetown.</h1>
+          <h1 class="hero-headline">1-Bedroom Apartments in&nbsp;Georgetown, TX</h1>
           <p class="lede">Comfortable, character-filled 1-bedroom apartment living just a 10-minute walk from Historic Georgetown Square.</p>
           <div class="hero-actions">
             <a href="#contact" class="btn btn-primary">Schedule a Tour</a>
@@ -165,7 +218,7 @@
             <p>Out on I-35, new complexes run to hundreds of units, with parking garages, long interior hallways, and a leasing office you visit once. Here, life centers on one courtyard. You learn your neighbors&rsquo; names, the trees are older than the building, and Georgetown&rsquo;s Square is a walk up Austin Avenue instead of a drive.</p>
           </div>
           <figure class="split-media reveal">
-            <img src="assets/community-courtyard.jpg" width="1024" height="1280" loading="lazy" alt="Landscaped courtyard at The Georgian with a white bench, shrubs, and the two-story brick building">
+            <img src="assets/community-courtyard.webp" width="1024" height="1280" loading="lazy" alt="Landscaped courtyard at The Georgian with a white bench, shrubs, and the two-story brick building">
           </figure>
         </div>
         <ul class="highlights reveal">
@@ -260,9 +313,9 @@
         <p class="fine-print">Floor plans are illustrative and not to scale; layouts vary by unit. Rent shown is the current range for new residents and varies by unit, floor, and lease term. Pricing and availability are subject to change.</p>
 
         <div class="photo-row reveal">
-          <figure><img src="assets/interior-living.jpg" width="1200" height="900" loading="lazy" alt="Renovated living room with an orange sofa, area rug, and ceiling fan"></figure>
-          <figure><img src="assets/interior-kitchen.jpg" width="1200" height="900" loading="lazy" alt="Renovated kitchen with dark cabinets and white counters, open to the living room"></figure>
-          <figure><img src="assets/interior-bedroom.jpg" width="1200" height="900" loading="lazy" alt="Renovated bedroom with a ceiling fan and a door to a private balcony"></figure>
+          <figure><img src="assets/interior-living.webp" width="1200" height="900" loading="lazy" alt="Renovated living room with an orange sofa, area rug, and ceiling fan"></figure>
+          <figure><img src="assets/interior-kitchen.webp" width="1200" height="900" loading="lazy" alt="Renovated kitchen with dark cabinets and white counters, open to the living room"></figure>
+          <figure><img src="assets/interior-bedroom.webp" width="1200" height="900" loading="lazy" alt="Renovated bedroom with a ceiling fan and a door to a private balcony"></figure>
         </div>
       </div>
     </section>
@@ -319,8 +372,8 @@
           </div>
         </div>
         <div class="amenity-photos reveal">
-          <figure><img src="assets/amenity-walkway-pool.jpg" width="1500" height="768" loading="lazy" alt="Second-floor walkway overlooking the courtyard pool"></figure>
-          <figure><img src="assets/amenity-aerial-pool.jpg" width="1120" height="768" loading="lazy" alt="Aerial view of The Georgian’s buildings around the courtyard pool, with off-street parking"></figure>
+          <figure><img src="assets/amenity-walkway-pool.webp" width="1500" height="768" loading="lazy" alt="Second-floor walkway overlooking the courtyard pool"></figure>
+          <figure><img src="assets/amenity-aerial-pool.webp" width="1120" height="768" loading="lazy" alt="Aerial view of The Georgian’s buildings around the courtyard pool, with off-street parking"></figure>
         </div>
       </div>
     </section>
@@ -489,6 +542,8 @@
             <h3>Visit The Georgian</h3>
             <ul class="contact-list">
               <li><span class="label">Address</span>1700 S Austin Ave<br>Georgetown, TX 78626</li>
+              <li><span class="label">Phone</span><a href="tel:+15129300933">(512) 930-0933</a></li>
+              <li><span class="label">Office Hours</span>Mon&ndash;Fri &amp; Sun 9 am&ndash;5 pm<br>Saturday closed</li>
               <li><span class="label">Rent</span>1 Bed / 1 Bath, $1,000&ndash;$1,200/mo</li>
               <li><span class="label">Ready to Apply?</span><a href="https://cottagerose.managebuilding.com/Resident/rental-application/new" target="_blank" rel="noopener">Start your rental application</a></li>
             </ul>
@@ -513,6 +568,8 @@
           <h2>Visit</h2>
           <ul>
             <li>1700 S Austin Ave<br>Georgetown, TX 78626</li>
+            <li><a href="tel:+15129300933">(512) 930-0933</a></li>
+            <li>Mon&ndash;Fri &amp; Sun 9 am&ndash;5 pm<br>Saturday closed</li>
             <li><a href="https://www.google.com/maps/dir/?api=1&amp;destination=1700+S+Austin+Ave%2C+Georgetown%2C+TX+78626" target="_blank" rel="noopener">Get Directions</a></li>
           </ul>
         </div>
@@ -543,6 +600,23 @@
     </div>
   </footer>
 
-  <script src="main.js?v=4"></script>
+  <script src="main.js?v=5"></script>
+  <script>
+    // GA4 lead-intent events: phone taps and Apply Online clicks.
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a');
+      if (!a || !window.gtag) return;
+      var h = a.getAttribute('href') || '';
+      if (h.indexOf('tel:') === 0) {
+        gtag('event', 'phone_tap', { link_url: h });
+        // Google Ads: Georgian - Phone Tap
+        gtag('event', 'conversion', { 'send_to': 'AW-18612432305/f9o_CM_swNIdELHbjKtF', 'value': 1.0, 'currency': 'USD' });
+      } else if (h.indexOf('managebuilding.com') !== -1) {
+        gtag('event', 'apply_online_click', { link_url: h });
+        // Google Ads: Georgian - Apply Online Click
+        gtag('event', 'conversion', { 'send_to': 'AW-18612432305/ftohCMXdy9IdELHbjKtF', 'value': 1.0, 'currency': 'USD' });
+      }
+    });
+  </script>
 </body>
 </html>
